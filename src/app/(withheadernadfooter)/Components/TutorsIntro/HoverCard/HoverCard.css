@@ -1,0 +1,51 @@
+.hover-card-container {
+    margin: 12px;
+  }
+  
+  .card {
+    position: relative;
+    width: 340px;
+    height: 540px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin: 16px;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.5s ease;
+  }
+  
+  .card:hover {
+    transform: scale(1.02);
+  }
+  
+  .card-content {
+    position: absolute;
+    z-index: 1;
+    text-align: center;
+    color: whitesmoke;
+  }
+  
+  .card-gif {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+  }
+  
+
+  @media (max-width: 500px) {
+    .card {
+        width: 280px;
+        height: 450px;
+        margin: auto;
+        padding: auto;
+        
+      }
+  }

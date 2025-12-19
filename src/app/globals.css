@@ -1,0 +1,214 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Faq Section css */
+
+@keyframes slideInFromTop {
+  0% {
+    transform: translateY(-100px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.faqMain {
+  display: flex;
+  flex-direction: column;
+  margin: 40px 0;
+  background-color: #01233c;
+}
+
+.faqAnimate {
+  animation: slideInFromTop 1s ease-out forwards;
+}
+
+.faqHeading {
+  font-family: "alfa slab one";
+  font-size: 72px;
+  text-align: center;
+  color: white;
+  opacity: 20%;
+}
+
+.faqCollapsibleList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 60%;
+  margin: 0 auto;
+  padding: 30px;
+  border-width: 3px;
+  border-style: solid;
+  border-image: linear-gradient(to top,
+      rgb(49, 54, 120),
+      rgba(188, 188, 188, 0)) 0 100%;
+}
+
+.faqItem {
+  border-radius: 4px;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.faqHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  cursor: pointer;
+  color: white;
+}
+
+.faqNumber {
+  font-size: 16px;
+  font-weight: bold;
+  padding: 0 10px;
+  font-family: "poppins";
+}
+
+.faqTitle {
+  flex-grow: 1;
+  font-size: 16px;
+  margin-left: 5px;
+  font-family: "poppins";
+}
+
+.faqToggleButton {
+  border: none;
+  border-radius: 4px;
+  font-size: 1.2em;
+  width: 60px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.faqContent {
+  padding: 15px;
+  color: #ffffff;
+  font-family: "poppins";
+  background: rgb(255, 255, 255);
+  background: linear-gradient(0deg,
+      rgba(255, 255, 255, 0.2863270308123249) 0%,
+      rgba(255, 255, 255, 0.28352591036414565) 100%);
+}
+
+/* Background colors for open and closed states */
+.faqOpenHeader {
+  background: rgb(255, 255, 255);
+  background: linear-gradient(0deg,
+      rgba(255, 255, 255, 0.2863270308123249) 0%,
+      rgba(255, 255, 255, 0.28352591036414565) 100%);
+}
+
+.faqClosedHeader {
+  background: rgb(255, 255, 255);
+  background: linear-gradient(0deg,
+      rgba(255, 255, 255, 0.2863270308123249) 0%,
+      rgba(255, 255, 255, 0.28352591036414565) 100%);
+}
+
+.faqOpen .faqContent {
+  background: rgb(255, 255, 255);
+  background: linear-gradient(0deg,
+      rgba(255, 255, 255, 0.2863270308123249) 0%,
+      rgba(255, 255, 255, 0.28352591036414565) 100%);
+}
+
+.faqClosed .faqToggleButton {
+  background: rgb(255, 255, 255);
+  background: linear-gradient(0deg,
+      rgba(255, 255, 255, 0.2863270308123249) 20%,
+      rgba(255, 255, 255, 0.28352591036414565) 100%);
+}
+
+.faqOpen .faqToggleButton {
+  background-color: #ffc107;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .faqMain {
+    margin: 20px 0;
+  }
+
+  .faqCollapsibleList {
+    width: 95%;
+  }
+
+  .faqHeading {
+    font-size: 36px;
+  }
+
+  .faqTitle {
+    flex-grow: 1;
+    font-size: 14px;
+    margin-left: 5px;
+    font-family: "poppins";
+  }
+
+  .faqNumber {
+    font-size: 12px;
+  }
+
+  .faqContent {
+    font-size: 1.6vh;
+    font-weight: 100;
+  }
+}
+
+@media (max-width: 480px) {
+  .faqHeading {
+    font-size: 24px;
+  }
+}
+
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0); /* Start from the left side */
+  }
+  100% {
+    transform: translateX(-100%); /* Scroll completely off-screen to the left */
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  animation: marquee 35s linear infinite; /* Default speed (for larger screens) */
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused; /* Pause animation on hover */
+}
+
+.fixed-ticker-wrapper {
+  position: fixed; /* Fix the ticker at the top or bottom */
+  top: 0; /* Or use `bottom: 0` to fix it at the bottom */
+  left: 0;
+  width: 100%;
+  background-color: #1a1a1a; /* Dark background color for better visibility */
+  z-index: 1000; /* Ensures it stays on top of other elements */
+}
+
+.fixed-ticker-container {
+  overflow: hidden; /* Hide anything outside the container */
+  width: 100%; /* Full width of the screen */
+  padding: 10px 0; /* Optional padding */
+}
+
+/* Media Query for Mobile View (example: max-width of 768px) */
+@media (max-width: 768px) {
+  .animate-marquee {
+    animation: marquee 5s linear infinite; /* Increase speed on smaller screens */
+  }
+}

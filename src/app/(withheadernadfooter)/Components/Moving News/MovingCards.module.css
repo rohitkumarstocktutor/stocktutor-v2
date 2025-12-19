@@ -1,0 +1,28 @@
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.overflowContainer {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.slider {
+  display: flex;
+  width: calc(400%); 
+  animation: slide 120s linear infinite;
+}
+
+.imageContainer {
+  width: 270px;
+  height: 350px;
+  margin: 10px 10px;
+  position: relative;
+  flex-shrink: 0;
+}

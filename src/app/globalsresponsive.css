@@ -1,0 +1,486 @@
+@media (min-width: 992px) and (max-width: 1367px) {
+  .homepagevideo{
+    height: auto;
+  }
+}
+@media (min-width: 820px) and (max-width: 1180px) {
+  
+}
+@media (min-width: 992px) and (max-width: 1280px) {
+  .header_nav .navbar_top .nav-link {
+    padding: 18px 10px !important;
+    margin: 0px 0px;
+    font-size: 14px;
+  }
+
+  .navbar-nav.flex-grow-1.justify-content-center {
+    justify-content: flex-start !important;
+  }
+
+  .homepagevideo {
+    width: 100%;
+    /* height: 50vh; */
+    object-fit: cover;
+  }
+}
+
+@media (min-width: 1281px) and (max-width: 1370px) {
+  .mySwiper11.swiper-horizontal {
+    height: 480px;
+  }
+
+  .header_nav .navbar_top .nav-link {
+    padding: 18px 11px !important;
+  }
+
+  .homepageDescription {
+    font-size: 18px;
+  }
+
+  h1.mainheading {
+    font-size: 36px;
+  }
+
+  .masterclassvideo {
+    width: 100%;
+    height: 90vh;
+    object-fit: cover;
+  }
+
+  .studentimg {
+    position: relative;
+    width: 100%;
+    height: 370px;
+  }
+
+  .testimonitl_section::after {
+    height: 286px;
+    top: 35%;
+  }
+
+  .studenttestmonal .swiper-button-prev {
+    top: 48%;
+  }
+
+  .studenttestmonal .swiper-button-next {
+    top: 48%;
+  }
+
+  .mySwiper.swiper-horizontal {
+    height: 400px;
+  }
+
+  .btnback {
+    width: 9%;
+  }
+
+  .tading_viewbody tr td {
+    font-size: 15px;
+    padding: 10px !important;
+  }
+}
+
+@media (min-width: 1367px) and (max-width: 1450px) {
+  .header_nav .navbar_top .nav-link {
+    padding: 18px 11px !important;
+  }
+}
+
+/* 150% reg zoom effect */
+@media (max-width: 1300px) and (min-width: 1200px) {
+  .heaer_Searchbar ul {
+    margin-bottom: 0;
+  }
+
+  .fontheadingzoomsize {
+    font-size: 36px !important;
+  }
+
+  .pgrzoomsize {
+    font-size: 16px !important;
+  }
+
+  .mySwiper.swiper-horizontal {
+    height: unset;
+  }
+
+  .studentimg {
+    height: 280px;
+  }
+
+  .testimonitl_section::after {
+    height: 234px;
+    top: 31%;
+  }
+
+  .studenttestmonal .text-center.mb-5 {
+    margin-bottom: 0 !important;
+  }
+
+  .testimoialcont h4 {
+    font-weight: 400;
+  }
+
+  .masterclassvideo {
+    height: 87vh;
+  }
+
+  .bottom_bnt {
+    bottom: 26px;
+  }
+
+  .leftaligncenter {
+    display: unset;
+  }
+
+  .Trading_video {
+    height: 350px;
+  }
+
+  .btnback {
+    width: 9%;
+  }
+
+  .tading_viewbody tr td {
+    padding: 6px !important;
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  .table_header tr th {
+    padding: 10px 6px !important;
+    font-size: 14px;
+    font-weight: 400;
+  }
+}
+
+@media (min-width: 1451px) and (max-width: 1550px) {
+}
+
+@media (min-width: 1600px) and (max-width: 1920px) {
+}
+
+@media (min-width: 992px) and (max-width: 1367px) {
+}
+
+
+@media (min-width: 1024px) and (max-width: 1025px) {
+  h2.subheading{
+  font-size: 26px !important;
+  }
+  .mb-5.mobile_btm0{
+    margin-bottom: 20px !important;
+  }
+  .header_nav .navbar_top .nav-link{
+    padding: 18px 9px !important;
+  }
+  .masterclassvideo{
+    height: unset;
+  }
+  .homepagevideo{
+    height: unset !important;
+  }
+  .our-portfolio-section-container.ptb-80.d-lg-block.d-none{
+    display: none !important;
+  }
+  .d-lg-none.mobile_1024{
+    display: block !important;
+  }
+  .scroll_animate .col{
+    min-width:46vw !important
+  }
+  .d-lg-block.d-none.hide1024desktop{
+    display: none !important;
+  }
+  .d-lg-none.showdesktop1024{
+    display:block !important;
+  }
+  .currilist .iconboxe{
+    margin-left: -3% !important;
+  }
+   .d-lg-block.d-none.hide1024desktop{
+    display: none !important;
+  }
+  .d-lg-block.d-none.hide1024desktop{
+    display: none !important;
+  }
+  .studentimg{
+    height: 205px;
+  }
+  .mySwiper.swiper-horizontal{
+    height: unset;
+  }
+  .d-lg-none.pt60.pb60.desktopshow1020{
+    display: block !important;
+  }
+  .cardmasterclass{
+    width: 70%;
+  }
+  .d-lg-none.desktopshow1020{
+    display: block !important;
+  }
+  
+}
+@media (min-width: 1114px) and (max-width: 1115px) {
+  .studentimg {
+    height: 314px;
+    margin-top: 25px;
+}
+.mySwiper.swiper-horizontal {
+  height: unset;
+}
+}
+
+/*--------------------------------------------- tablet Responsive css------------------------------------ */
+/*--------------------------------------------- tablet Responsive css------------------------------------ */
+
+@media (max-width: 991px) {
+  
+  .homepagevideo {
+    width: 100%;
+    height: unset
+    /* object-fit: cover; */
+  }
+  .mobile_show {
+    display: block;
+  }
+  .serachbarheader {
+    display: none;
+  }
+
+  .title_header.mb-4 {
+    margin-bottom: 0 !important;
+  }
+  ul.app_icon {
+    display: flex;
+    gap: 15px;
+  }
+  .footer_links li img {
+    width: 120px;
+  }
+  .mySwiper11 {
+    display: none;
+  }
+  .flex_row li {
+    margin-bottom: 5px;
+  }
+  .flex_row ul {
+    padding: 0;
+    text-align: center;
+  }
+  .flex_row li img {
+    width: 50%;
+  }
+  .mobile_btm0.mb-5 {
+    margin-bottom: 20px !important;
+  }
+
+  .footer_conent {
+    width: 100%;
+  }
+
+  .p-0.mobilemenu {
+    padding: 15px 10px !important;
+  }
+
+  .mobilemenu .nav-item {
+    border-bottom: 1px solid #ccc;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  .masterclassvideo {
+    height: unset;
+  }
+
+  .bottom_bnt {
+    bottom: 10px;
+    display: none;
+  }
+
+  .btn_date,
+  .btn.btn_enroll_now {
+    padding: 5px 10px !important;
+    font-size: 15px !important;
+  }
+
+  .row.reverse_row {
+    flex-direction: row-reverse;
+  }
+
+  h1.mainheading {
+    font-size: 30px;
+  }
+  .testimonitl_section::after {
+    background-color: #f7f8fd;
+    height: unset;
+  }
+  .testimoialcont h4 {
+    color: #000;
+    text-align: center;
+    font-size: 22px;
+    padding: 15px 0;
+    margin-bottom: 0;
+  }
+  .testimoialcont p {
+    text-align: center;
+    width: 100%;
+    color: #000;
+    font-size: 18px;
+  }
+  .studenttestmonal .swiper-button-prev {
+    top: 25%;
+  }
+
+  .studenttestmonal .swiper-button-next {
+    top: 25%;
+  }
+  .mySwiper.swiper-horizontal {
+    height: unset;
+  }
+  .studentimg {
+    height: 304px;
+  }
+}
+@media (max-width: 768px) {
+  .row.reverse_column {
+    flex-direction: column-reverse;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px){
+  .scroll_animate .col {
+    min-width: 46vw !important;
+    flex: 1 1;
+  }
+  .currilist .iconboxe{
+    margin-left: -4% !important;
+  }
+
+
+
+
+}
+
+@media (min-width: 568px) and (max-width: 767px){
+  .scroll_animate .col {
+    min-width: 59vw !important;
+}
+.app_icon img{
+  width: 27% !important;    
+}
+.app_icon{
+  margin-top: 30px;
+}
+.app_icon ul{
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+.btn_blckout{
+  font-weight: 700 !important;
+  color: #050845 !important;
+}
+}
+/*--------------------------------------------- Mobile Responsive css------------------------------------ */
+/*--------------------------------------------- Mobile Responsive css------------------------------------ */
+
+@media (min-width: 300px) and (max-width: 576px) {
+  
+
+
+  .fluidpad .container-fluid {
+    width: 100%;
+  }
+
+  .serachbarheader {
+    display: none;
+  }
+
+  .homepagevideo {
+    width: 100%;
+    height: auto;
+    /* object-fit: cover; */
+  }
+
+  .btn.btn-login {
+    /* width: unset; */
+    padding: 4px 14px;
+  }
+
+  .heaer_Searchbar ul {
+    padding: 0;
+    margin: 0;
+  }
+
+  .navbar-toggler {
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .header_nav .navbar_top {
+    width: unset;
+  }
+
+  h1.mainheading {
+    font-size: 30px;
+  }
+
+  .pt60 {
+    padding-top: 30px;
+  }
+
+  .pb60 {
+    padding-bottom: 30px;
+  }
+
+  .header_nav .navbar_top .p-0 {
+    padding: 0 13px !important;
+  }
+
+  .testimoialcont p {
+    text-align: center;
+    width: 100%;
+    color: #000;
+    font-size: 18px;
+  }
+
+  .studentimg {
+    height: 80px;
+  }
+
+  .mySwiper.swiper-horizontal {
+    height: unset;
+  }
+
+  .studenttestmonal .swiper-button-prev:after,
+  .studenttestmonal .swiper-button-next:after {
+    width: 35px;
+    height: 35px;
+    font-size: 11px !important;
+    background-color: #fff;
+  }
+
+  .pgrzoomsize {
+    font-size: 18px !important;
+    margin-bottom: 25px !important;
+  }
+
+  .footer_socallist ul {
+    justify-content: center;
+    margin: 10px 0;
+  }
+
+  .arrowup {
+    bottom: 20px;
+  }
+
+  h1.mainheading {
+    font-size: 24px;
+  }
+
+  /* master class responsive  */
+  .Trading_video {
+    height: unset;
+  }
+}

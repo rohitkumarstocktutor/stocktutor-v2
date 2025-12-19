@@ -1,0 +1,429 @@
+.coursePage {
+    padding: 20px;
+    background-color: #01233C;
+    height: 100%;
+    padding-top: 100px;
+}
+
+.toptab{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+}
+
+.topbaroption{
+    display: flex;
+    justify-content: end;
+    margin: 0rem 1rem 1rem 1rem;
+    gap: 20px;
+}
+
+.tabb {
+    padding: 8px 16px; 
+    border-radius: 12px; 
+    color: white; 
+  }
+
+  .tabb-active {
+    background-color: #FFCB42; 
+    color: #011422;
+  }
+
+  .tabb-inactive {
+    background-color: #4b5563; 
+  }
+
+.titleContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.title {
+    font-size: 100px;
+    color: #ffffff;
+    text-align: left;
+    font-family: 'alfa slab one';
+    opacity: 25%;
+    letter-spacing: 4px;
+}
+
+.tabs {
+    display: flex;
+    gap: 16px;
+}
+
+.tab {
+    padding: 10px 20px;
+    background-color: #FFCB42;
+    color: #01233C;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.tab:hover {
+    background-color: #FFB20C;
+}
+
+.tab.active {
+    background-color: #FFB20C;
+    color: #ffffff;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    height: calc(100vh - 20px);
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.container::-webkit-scrollbar {
+    display: none;
+}
+
+.sidebar {
+    margin-top: 16px;
+    width: 260px;
+    background-color: #011422;
+    padding: 20px;
+    border-radius: 16px;
+    height: fit-content;
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+}
+
+.filterSection {
+    margin-bottom: 20px;
+}
+
+.filterHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #011422;
+    color: #ffffff;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.filterContent {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #01233C;
+    border-radius: 8px;
+}
+
+.filterSelect {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 20px;
+    background-color: #01233C;
+    width: 100%;
+}
+
+.gridContainer {
+    flex: 1;
+}
+
+.cardContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+}
+
+@media (min-width: 1100px) and (max-width: 1285px) {
+    .cardContainer {
+      grid-template-columns: repeat(2, 1fr); 
+    }
+  }
+
+
+  @media (max-width: 1160px) {
+    .toptab{
+        display: grid;
+        width: 90%;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+    }
+  }   
+
+
+@media (min-width: 335px) and (max-width: 1099px) {
+    .cardContainer {
+      grid-template-columns: repeat(1, 1fr); 
+    }
+  }  
+
+
+@media (max-width: 720px) {
+    .title{
+        font-size: 48px;
+        margin: auto;
+        
+    }
+
+    .toptab{
+        margin-top: -40px;
+        width: 100%;
+    }
+
+    .topbaroption{
+        font-size: 16px;
+        gap: 8px;
+        width: 100%;
+        margin: auto;
+       }
+
+    .tabb {
+        font-size: 12px;
+        padding: 6px 16px; 
+        border-radius: 12px; 
+        color: white; 
+    }   
+
+    .sidebar{
+        display: none;
+    }
+  }  
+
+
+@media (min-width: 300px) and (max-width: 700px) {
+    .container {
+        display: grid;
+    }
+    
+    .title {
+        font-size: 24px;
+        text-align: center;
+        padding: -40px 0px;
+    }
+  } 
+.card {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    justify-content: space-between;
+    gap: 20px;
+    border: 2px solid #FFCB42;
+    padding: 24px;
+    border-radius: 16px;
+    background-color: #011422;
+    margin: 16px;
+    height: 360px;
+}
+
+.image {
+    width:30%;
+    border-radius: 8px;
+}
+
+.cardTitle {
+    font-size: 24px;
+    font-family: 'alfa slab one';
+    margin-bottom: 12px;
+    font-weight: 900;
+    font-style: bold;
+    background: #FFFFFF;
+}
+
+.cardDescription {
+    font-size: 16px;
+    color: white;
+    margin-bottom: 12px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+
+.cardDetails {
+    font-size: 14px;
+    color: #FFCB42;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    width: fit-content;
+}
+
+.cardDetailswithBtn {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.exploreButton {
+    padding: 6px 20px;
+    /* border: 2px solid #FFCB42; */
+    color: #ffffff;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.dropdown {
+    padding: 6px 8px;
+    font-size: 12px;
+    background-color: #011422;
+    color: white;
+    border-radius: 12px;
+    width: 100%;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-bottom: 8px;
+}
+
+
+
+@media (max-width: 720px) {
+    .topbaroption {
+        display: none;
+    }
+
+    .dropdown {
+        display: block;
+    }
+}
+
+
+@media (min-width: 721px) {
+    .dropdown {
+        display: none;
+    }
+
+    .topbaroption {
+        display: flex;
+    }
+}
+
+
+@media (min-width: 335px) and (max-width: 450px) {
+    .card {
+      width: 100%; 
+      height: auto; 
+      padding: 16px; 
+      gap: 10px; 
+      margin: 8px; 
+    }
+  
+    .image {
+      width: 50%;
+    }
+  
+    .cardTitle {
+      font-size: 16px; 
+    }
+  
+    .cardDescription {
+      font-size: 12px; 
+    }
+  
+    .cardDetails {
+      font-size: 12px; 
+    }
+  
+    .exploreButton {
+      padding: 4px 16px; 
+      font-size: 12px; 
+    }
+  }
+  
+
+  @media (min-width: 250px) and (max-width: 334px) {
+    .cardContainer {
+        grid-template-columns: repeat(1, 1fr); 
+        gap: 10px; 
+    }
+
+    .card {
+        width: 100%; 
+        height: auto; 
+        padding: 12px; 
+        margin: 8px; 
+        gap: 8px; 
+    }
+
+    .image {
+        width: 50%; 
+        height: auto; 
+    }
+
+    .cardTitle {
+        font-size: 14px; 
+    }
+
+    .cardDescription {
+        font-size: 10px; 
+    }
+
+    .cardDetails {
+        font-size: 10px; 
+    }
+
+    .exploreButton {
+        padding: 4px 12px; 
+        font-size: 10px; 
+    }
+}
+
+
+
+/* search bar */
+.noCoursesFound {
+    text-align: center;
+    padding: 50px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+  }
+  
+  .noCoursesText {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .highlight {
+    color: #ff6b6b;
+    font-weight: bold;
+  }
+  
+  .suggestedActions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+  }
+  
+ 
+
+
+
+
+

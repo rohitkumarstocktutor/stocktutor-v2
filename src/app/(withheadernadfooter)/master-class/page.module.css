@@ -1,0 +1,491 @@
+@keyframes slideInFromLeft {
+  0% {
+    transform: translateX(-100px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInFromRight {
+  0% {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.main {
+  padding: 20px 80px;
+  background-image: url("https://res.cloudinary.com/dixi57x2b/image/upload/v1721912336/qwphapmuutgijopf49kr.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+  margin: 100px 0px 0px 0px;
+}
+
+.contentbox {
+  padding: 0px 20px;
+  max-width: fit-content;
+}
+
+.heading {
+  font-size: 44px;
+  color: white;
+  max-width: 600px;
+  text-transform: uppercase;
+  font-family: "Alfa Slab One", sans-serif;
+}
+
+.mainline {
+  color: #ffcb42;
+}
+
+.paragraph {
+  color: white;
+  max-width: 450px;
+  margin-bottom: 24px;
+  font-size: 20px;
+}
+
+.enrollbtndiv {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+
+.enrollbtn {
+  color: #000000;
+  background-color:#ffcb42 ;
+  background-position: center center;
+  background-size: cover;
+  padding: 12px 40px;
+  margin-bottom: 28px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.boxes {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  /* Ensure it wraps on smaller screens */
+}
+
+.box1,
+.box2,
+.box3 {
+  width: 150px;
+  border-radius: 12px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  text-align: center;
+  /* Center text alignment */
+}
+
+.box1 {
+  border: 1px solid #4de2d9;
+  background: radial-gradient(circle,
+      rgba(125, 125, 125, 0.25) 100%,
+      rgba(125, 125, 125, 0.219) 100%);
+}
+
+.box1 span {
+  color: #4de2d9;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.box1 p {
+  color: white;
+  font-size: 14px;
+  width: 120px;
+}
+
+.box2 {
+  border: 1px solid #33c878;
+  background: radial-gradient(circle,
+      rgba(125, 125, 125, 0.25) 100%,
+      rgba(125, 125, 125, 0.219) 100%);
+}
+
+.box2 span {
+  color: #33c878;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.box2 p {
+  color: white;
+  font-size: 14px;
+  width: 120px;
+}
+
+.box3 {
+  border: 1px solid #df6ef2;
+  background: radial-gradient(circle,
+      rgba(125, 125, 125, 0.25) 100%,
+      rgba(125, 125, 125, 0.219) 100%);
+}
+
+.box3 span {
+  color: #df6ef2;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.box3 p {
+  color: white;
+  font-size: 14px;
+  width: 120px;
+}
+.animationLeftToRight {
+  max-width: fit-content;
+}
+
+@media (min-width: 1240px) {
+  .animationLeftToRight {
+    animation: slideInFromLeft 1s ease-out forwards;
+  }
+
+  .animationRightToLeft {
+    animation: slideInFromRight 1s ease-out forwards;
+  }
+}
+
+/* .clipbox video {
+  border-radius: 12px;
+  max-width: 100%;
+  height: 340px;
+  width: 550px;
+  margin-bottom: 30px;
+} */
+
+.myvideo {
+  position: relative;
+  height: 340px;
+  width: 600px;
+  overflow: hidden;
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+@media (max-width: 648px) {
+  .myvideo {
+    height: 300px;
+    width: 450px;
+    border-radius: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .myvideo {
+    height: 250px;
+    width: 360px;
+    border-radius: 12px;
+  }
+}
+
+@media (max-width: 380px) {
+  .myvideo {
+    height: 250px;
+    width: 280px;
+    border-radius: 12px;
+  }
+}
+
+
+.myvideo iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.clipbox p {
+  font-family: "Alfa Slab One", sans-serif;
+  color: white;
+  font-size: 24px;
+  margin-bottom: 1px;
+  text-align: left;
+  /* Center text alignment */
+}
+
+.clipbox span {
+  color: #ffcb42;
+  font-size: 48px;
+  text-align: left;
+  /* Center text alignment */
+}
+
+@media (max-width: 1280px) {
+  .clipbox p {
+    font-size: 18px;
+  }
+
+  .clipbox span {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .main {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 1100px) {
+
+  .main {
+    /* max-width: 100%; */
+
+    /* padding: 10px; */
+    /* flex-direction: column; */
+    /* gap: 20px; */
+    padding: 60px 0px 0px 0px;
+  }
+
+  .contentbox {
+    max-width: fit-content;
+    text-align: center;
+    padding: 0px 0px;
+    /* border: 2px solid red; */
+    /* margin-top: 40px; */
+    margin: auto;
+  }
+
+  .heading {
+    font-size: 36px;
+    max-width: 80%;
+    margin: auto;
+  }
+
+  .paragraph {
+    font-size: 20px;
+    max-width: 60%;
+    margin: auto;
+  }
+
+  .enrollbtndiv {
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .enrollbtn {
+    margin-top: 10px;
+    font-size: 14px;
+    padding: 12px 28px;
+  }
+
+  .boxes {
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    /* border: 2px solid red; */
+    max-width: 100%;
+  }
+
+  .box1 span,
+  .box2 span,
+  .box3 span {
+    font-size: 16px;
+  }
+
+  .box1 p,
+  .box2 p,
+  .box3 p {
+    font-size: 14px;
+  }
+
+  .clipbox {
+    display: grid;
+    gap: 20;
+    margin: auto;
+  }
+
+  .clipbox video {
+    border-radius: 12px;
+    max-width: 100%;
+    height: 300px;
+    margin: auto;
+  }
+
+  .clipbox p {
+    font-size: 18px;
+    margin-bottom: 4px;
+    text-align: center;
+  }
+
+  .clipbox span {
+    font-size: 36px;
+    text-align: center;
+  }
+
+}
+
+@media (max-width: 768px) {
+  .main {
+    /* max-width: 100%; */
+
+    /* padding: 10px; */
+    /* flex-direction: column; */
+    /* gap: 20px; */
+    margin: 80px 0px 0px 0px;
+  }
+
+  .contentbox {
+    max-width: 100%;
+    text-align: center;
+    padding: 0px 0px;
+    /* border: 2px solid red; */
+    /* margin-top: 40px; */
+  }
+
+  .heading {
+    font-size: 36px;
+    max-width: 80%;
+    margin: auto;
+  }
+
+  .paragraph {
+    font-size: 14px;
+    max-width: 80%;
+    margin: auto;
+  }
+
+  .enrollbtn {
+    margin-top: 10px;
+    font-size: 14px;
+    padding: 12px 28px;
+  }
+
+  .boxes {
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    /* border: 2px solid red; */
+    max-width: 100%;
+  }
+
+  .box1 span,
+  .box2 span,
+  .box3 span {
+    font-size: 16px;
+  }
+
+  .box1 p,
+  .box2 p,
+  .box3 p {
+    font-size: 12px;
+  }
+
+  .clipbox {
+    display: grid;
+    gap: 20;
+    margin: auto;
+  }
+
+  .clipbox video {
+    border-radius: 12px;
+    max-width: 80%;
+    height: 300px;
+    margin: auto;
+  }
+
+  .clipbox p {
+    font-size: 18px;
+    margin-bottom: 4px;
+    text-align: center;
+  }
+
+  .clipbox span {
+    font-size: 36px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 560px) {
+  .main {
+    gap: 10px;
+    /* margin: 10px 10px 10px 10px; */
+    padding: 10px 0px;
+  }
+
+  .heading {
+    font-size: 24px;
+  }
+
+  .paragraph {
+    font-size: 12px;
+  }
+
+  .enrollbtn {
+    font-size: 12px;
+    padding: 10px 20px;
+  }
+
+  .box1,
+  .box2,
+  .box3 {
+    width: 100px;
+    height: 100px;
+    text-align: center;
+  }
+
+  .boxes {
+    align-items: center;
+    justify-content: center;
+  }
+
+  .box1 span,
+  .box2 span,
+  .box3 span {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .box1 p,
+  .box2 p,
+  .box3 p {
+    font-size: 10px;
+    text-align: center;
+    padding: 0px 20px;
+  }
+
+  .clipbox {
+    margin: auto;
+  }
+
+  .clipbox video {
+    height: 150px;
+  }
+
+  .timing p {
+    margin-bottom: 2px;
+  }
+
+  .clipbox p {
+    font-size: 12px;
+  }
+
+  .clipbox span {
+    font-size: 16px;
+  }
+}

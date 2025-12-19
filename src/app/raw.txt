@@ -1,0 +1,424 @@
+import "@fontsource/alfa-slab-one";
+import "@fontsource/poppins";
+
+
+"use client";
+import { toastError, toastSuccess } from "@/app/utils/utils";
+import axios from "axios";
+import React, { useState } from "react";
+import styled from "styled-components";
+import Image from "next/image";
+import { useRouter } from "next/navigation";
+import { MasterClassLeads } from "@/app/services/masterclass-leads.service";
+
+const Container = styled.div`
+  // border: 2px solid green;
+  background-color: #01233c;
+  padding: 0px 80px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: whitesmoke;
+  font-family: "Arial", sans-serif;
+  max-width: 100%;
+  height: auto;
+  margin: auto;
+  margin-top: 20px;
+  box-shadow: 0 0 0 5px transparent;
+  gap: 60px;
+
+  @media (max-width: 1286px) {
+    margin-top: 50px;
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    padding: 0px;
+    align-items: center; /* Center content in mobile view */
+  }
+`;
+
+const LeftSection = styled.div`
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  max-width: 45%;
+  height: 100%;
+
+  @media (max-width: 1286px) {
+    max-width: 100%;
+    gap: 24px;
+  }
+
+  @media (min-width: 769px) and (max-width: 1285px) {
+    gap: 28px;
+  }
+
+  @media (max-width: 768px) {
+    max-width: 100%;
+    gap: 16px;
+  }
+`;
+
+const RightSection = styled.div`
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+  justify-content: center;
+  width: 45%; /* Use width instead of max-width */
+  height: 100%;
+  margin-top: 0;
+  // border: 2px solid red;
+
+  @media (max-width: 768px) {
+    width: 100%; /* Make sure it's full width on mobile screens */
+  }
+`;
+
+const IframeContainer = styled.div`
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 20px;
+`;
+
+const Iframe = styled.iframe`
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  border: none;
+`;
+
+const PlayButton = styled.button`
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.6);
+  border: none;
+  border-radius: 50%;
+  padding: 20px;
+  cursor: pointer;
+  font-size: 2em;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+`;
+
+const PlayIcon = styled.svg`
+  width: 36px;
+  height: 36px;
+  fill: white;
+`;
+
+const Title = styled.h2`
+  font-family: "Alfa Slab One", cursive;
+  font-size: 2.8em;
+
+  @media (min-width: 1131px) and (max-width: 1284px) {
+    font-size: 2.6em;
+  }
+
+  @media (min-width: 769px) and (max-width: 1130px) {
+    font-size: 2em;
+  }
+
+  @media (max-width: 768px) {
+    font-size: 2em;
+    text-align: center;
+  }
+`;
+
+const Description = styled.text`
+  font-size: 3.2vh;
+  margin: auto;
+
+  // @media (min-width: 769px) and (max-width: 1285px) {
+  //   font-size: 2.4vh;
+  // }
+
+  @media (min-width: 1131px) and (max-width: 1284px) {
+    font-size: 1.5em;
+  }
+
+  @media (min-width: 881px) and (max-width: 1130px) {
+    font-size: 1.2em;
+  }
+
+  @media (min-width: 769px) and (max-width: 880px) {
+    font-size: 1em;
+  }
+
+  @media (max-width: 768px) {
+    font-size: 1em;
+    text-align: center;
+  }
+`;
+
+const Subtitle = styled.h3`
+  font-family: "Alfa Slab One", cursive;
+  font-size: 1.5em;
+  color: white;
+
+  @media (max-width: 768px) {
+    font-size: 1.2em;
+    text-align: center;
+  }
+`;
+
+const Text = styled.p`
+  font-size: 0.9em;
+
+  @media (max-width: 768px) {
+    font-size: 0.9em;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 4px;
+  }
+`;
+
+const Highlight = styled.span`
+  font-family: "Alfa Slab One", cursive;
+  font-size: 3.2em;
+  font-weight: 400;
+  color: rgba(255, 203, 66, 1);
+
+  @media (min-width: 1131px) and (max-width: 1280px) {
+    font-size: 2.6em;
+  }
+
+  @media (min-width: 881px) and (max-width: 1130px) {
+    font-size: 2.4em;
+  }
+
+  @media (min-width: 769px) and (max-width: 880px) {
+    font-size: 1.2em;
+  }
+
+  @media (max-width: 768px) {
+    font-size: 1.4em;
+  }
+`;
+
+const Strong = styled.span`
+  font-family: "Alfa Slab One", cursive;
+  font-weight: 200;
+  font-size: 16px;
+  color: whitesmoke;
+`;
+
+const Form = styled.form`
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+
+  @media (max-width: 768px) {
+    width: 100%;
+    align-items: center;
+  }
+`;
+
+const Input = styled.input`
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+  background-color: rgb(52, 67, 77);
+`;
+
+const Button = styled.button`
+  width: 100%;
+  padding: 10px;
+  background-color: rgba(255, 203, 66, 1);
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  font-weight: bold;
+  color: rgb(1, 35, 60);
+`;
+
+const BookingForm: React.FC = () => {
+
+  const navigate = useRouter()
+
+  const [UserName, setUserName] = useState("");
+  const [UserEmail, setUserEmail] = useState("");
+  const [UserPhone, setUserPhone] = useState("");
+  const [iframeSrc, setIframeSrc] = useState(
+    "https://player.vimeo.com/video/906291886?title=0&byline=0&portrait=0&badge=0&autopause=0&player_id=0&app_id=58479"
+  );
+  const [isPlaying, setIsPlaying] = useState(false);
+
+  const handleIframeClick = () => {
+    setIframeSrc(
+      "https://player.vimeo.com/video/906291886?autoplay=1&muted=0&controls=1&loop=1&title=0&byline=0&portrait=0&badge=0&autopause=0&player_id=0&app_id=58479"
+    );
+    setIsPlaying(true);
+  };
+
+  const handelSubmit = async (e: any) => {
+    e.preventDefault();
+    try {
+      if (!UserName || !UserEmail || !UserPhone) {
+        return toastError("Please Enter Required Details");
+      }
+      if (!/^\d{10}$/.test(UserPhone)) {
+        return toastError("Please Enter a Valid 10-digit Phone Number");
+      }
+
+
+      //Adding a new service page to send data
+      const payload = {
+        name: UserName,
+        email: UserEmail,
+        phone: UserPhone,
+      }
+
+      const response = await MasterClassLeads(payload)
+
+      if (response.data.status === false) {
+        return toastError(response.data.message);
+      }
+      toastSuccess("Your data has been submitted successfully!");
+      navigate.push('https://masterclass.stocktutor.in/Thankyou-Mentorship')
+      // Clear the form fields
+      setUserName("");
+      setUserEmail("");
+      setUserPhone("");
+    } catch (error) {
+      toastError("Please try again later");
+    }
+  };
+
+  return (
+    <div
+      style={{
+        padding: "0px 0px",
+        maxWidth: "100%",
+        backgroundColor: "#01233C",
+        marginTop: 0,
+      }}
+    >
+      <div
+        style={{
+          paddingTop: "1px ",
+          width: "90%",
+          borderRadius: "20px",
+          margin: "auto",
+        }}
+      >
+        <Container>
+          <LeftSection>
+            <div className="flex justify-center lg:justify-start items-center">
+              <Image
+                src="https://res.cloudinary.com/dixi57x2b/image/upload/v1721900793/prcctvdirkooekeseuw4.png"
+                alt="logo"
+                width={200}
+                height={200}
+              />
+            </div>
+            <Title>
+              <span style={{ color: "rgba(255, 203, 66, 1)" }}>
+                BSE CERTIFIED <br />
+              </span>{" "}
+              LIVE MENTORSHIP PROGRAM
+            </Title>
+            <Description
+              // style={{ fontSize: "3.2vh", margin: "auto" }}
+              className="lg:text-left sm:text-justify sm:w-full"
+            >
+              StockTutor's BSE Certified Live Masterclass teaches you to make
+              money and achieve financial independence through stock trading
+              with expert-led live sessions.
+            </Description>
+            <div style={{ justifyContent: "center" }}>
+              <Text>
+                <Strong>DATE -</Strong> <Highlight> 7 SEP</Highlight>
+              </Text>
+              <Text>
+                <Strong>PERIOD -</Strong> <Highlight> 3 MONTHS</Highlight>
+              </Text>
+              <Text>
+                <Strong>MODE -</Strong> <Highlight> HYBRID</Highlight>
+              </Text>
+            </div>
+          </LeftSection>
+          <RightSection>
+            <IframeContainer>
+              <Iframe
+                src={iframeSrc}
+                allow="autoplay; fullscreen; picture-in-picture; clipboard-write"
+                title="Testimonial Video"
+              ></Iframe>
+              {!isPlaying && (
+                <PlayButton onClick={handleIframeClick}>
+                  <PlayIcon
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                  >
+                    <path d="M8 5v14l11-7z" />
+                  </PlayIcon>
+                </PlayButton>
+              )}
+            </IframeContainer>
+
+            <Form onSubmit={handelSubmit} style={{ width: "100%" }}>
+              <div style={{ width: "100%" }}>
+                <label>Name</label>
+                <Input
+                  value={UserName}
+                  onChange={(e) => setUserName(e.target.value)}
+                  type="text"
+                  placeholder="Enter your Name"
+                  required
+                />
+              </div>
+
+              <div style={{ width: "100%" }}>
+                <label>Email</label>
+                <Input
+                  value={UserEmail}
+                  onChange={(e) => setUserEmail(e.target.value)}
+                  type="email"
+                  placeholder="Enter your Email"
+                  required
+                />
+              </div>
+
+              <div style={{ width: "100%" }}>
+                <label>Phone Number</label>
+                <Input
+                  value={UserPhone}
+                  onChange={(e) => setUserPhone(e.target.value)}
+                  type="tel"
+                  pattern="[0-9]{10}"
+                  title="Please enter a valid 10-digit phone number"
+                  placeholder="Enter your Phone Number"
+                  required
+                />
+              </div>
+
+              <Button type="submit">Register Now</Button>
+            </Form>
+          </RightSection>
+        </Container>
+      </div>
+    </div>
+  );
+};
+
+export default BookingForm;

@@ -1,0 +1,215 @@
+.slider {
+  max-width: 100%;
+  margin: 0 auto;
+  position: relative;
+  top: -50px;
+}
+
+.card {
+  height: 360px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  background: rgb(255, 255, 255);
+  background: linear-gradient(0deg, rgba(255, 255, 255, 0.345) 0%, rgba(255, 255, 255, 0.066) 100%);
+  border-radius: 30px;
+  color: white;
+  margin: 0px 20px;
+
+}
+
+.secondcard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  padding: 20px 40px;
+  height: 40%;
+  width: 100%;
+}
+
+
+.cardhead {
+  font-size: 2vh;
+  width: fit-content;
+  font-family: 'alfa slab one';
+  color: #ffbf00;
+}
+
+.heading {
+  font-size: 28px;
+  /* width: fit-content; */
+  font-family: 'alfa slab one';
+  color: #ffffff;
+  margin-bottom: 2vh;
+}
+
+.description {
+  max-width: 450px;
+  color: rgb(255, 255, 255);
+  font-size: 2.5vh;
+  text-align: left;
+  /* margin-bottom: 2vh; */
+  font-weight: 400;
+  font-family: 'Poppins';
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.image {
+  width: 30%;
+  border-radius: 8px;
+  margin: 10px;
+}
+
+.content {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.button {
+  padding: 8px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 20px 0px;
+  background-color: #ffbf00;
+  border: none;
+  color: #01223c;
+
+}
+
+.nextArrow {
+  position: absolute;
+  top: 110%;
+  /* Position arrows below the cards */
+  right: 46%;
+  transform: translateX(50%);
+  font-size: 4em;
+  color: #ffbf00;
+  cursor: pointer;
+}
+
+.prevArrow {
+  position: absolute;
+  top: 110%;
+  /* Position arrows below the cards */
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 4em;
+  color: #ffbf00;
+  cursor: pointer;
+}
+
+
+@media (min-width: 768px) and (max-width: 1285px) {
+  .heading {
+    font-size: 3vh;
+    /* width: fit-content; */
+    /* font-family: 'alfa slab one'; */
+    /* color: #ffffff; */
+    margin-bottom: 2vh;
+  }
+
+  .description {
+    max-width: 450px;
+    /* color: rgb(255, 255, 255); */
+    font-size: 1.5vh;
+    /* text-align: justify; */
+    /* margin-bottom: 0vh; */
+    /* font-weight: 400; */
+  }
+
+}
+
+
+@media (min-width: 306px) and (max-width: 970px) {
+  .card {
+    /* border: 2px solid red; */
+    display: grid;
+    flex-direction: column;
+    align-items: center;
+    background: rgb(255, 255, 255);
+    background: linear-gradient(0deg, rgba(255, 255, 255, 0.345) 0%, rgba(255, 255, 255, 0.066) 100%);
+    border-radius: 30px;
+    color: white;
+    margin: 0px 20px;
+    /* Add spacing between cards */
+  }
+
+  .secondcard {
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0px 10px;
+    height: 100%;
+    width: 100%;
+  }
+
+  .image {
+    /* border: 2px solid red; */
+    width: 30%;
+    height: auto;
+  }
+
+  .cardhead {
+    font-size: 1.8vh;
+    width: fit-content;
+    font-family: 'alfa slab one';
+    color: #ffbf00;
+  }
+
+  .heading {
+    font-size: 3vh;
+    /* width: fit-content; */
+    font-family: 'alfa slab one';
+    color: #ffffff;
+    font-weight: 100;
+    margin-bottom: .5vh;
+  }
+
+  .description {
+    max-width: 450px;
+    color: rgb(255, 255, 255);
+    font-size: 1.7vh;
+    text-align: justify;
+    margin-bottom: 0vh;
+    font-weight: 400;
+  }
+
+  .button {
+    font-size: 12px;
+    margin-bottom: 2vh;
+  }
+
+  .nextArrow {
+    position: absolute;
+    top: 105%;
+    /* Position arrows below the cards */
+    right: 46%;
+    transform: translateX(50%);
+    font-size: 4em;
+    color: #ffbf00;
+    cursor: pointer;
+  }
+
+  .prevArrow {
+    position: absolute;
+    top: 105%;
+    /* Position arrows below the cards */
+    left: 50%;
+    transform: translateX(-150%);
+    font-size: 4em;
+    color: #ffbf00;
+    cursor: pointer;
+  }
+}

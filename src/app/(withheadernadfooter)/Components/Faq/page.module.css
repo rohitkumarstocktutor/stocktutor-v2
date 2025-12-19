@@ -1,0 +1,198 @@
+@keyframes slideInFromTop {
+  0% {
+    transform: translateY(-100px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  margin: 40px 0;
+  background-color: #01233c;
+}
+
+.animate {
+  animation: slideInFromTop 1s ease-out forwards;
+}
+
+
+
+.heading {
+  font-family: "alfa slab one";
+  font-size: 72px;
+  text-align: center;
+  color: white;
+  opacity: 20%;
+}
+.collapsibleList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 60%;
+  margin: 0 auto;
+  padding: 30px;
+  border-width: 3px;
+  border-style: solid;
+  border-image: linear-gradient(
+      to top,
+      rgb(49, 54, 120),
+      rgba(188, 188, 188, 0)
+    )
+    0 100%;
+}
+
+
+
+.item {
+  border-radius: 4px;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  cursor: pointer;
+  color: white;
+}
+
+.number {
+  font-size: 16px;
+  font-weight: bold;
+  padding: 0 10px;
+  font-family: "poppins";
+}
+
+.title {
+  flex-grow: 1;
+  font-size: 16px;
+  margin-left: 5px;
+  font-family: "poppins";
+}
+
+.toggleButton {
+  border: none;
+  border-radius: 4px;
+  font-size: 1.2em;
+  width: 60px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.content {
+  padding: 15px;
+  color: #ffffff;
+  font-family: "poppins";
+  text-align: justify;
+  background: rgb(255, 255, 255);
+  background: linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.2863270308123249) 0%,
+    rgba(255, 255, 255, 0.28352591036414565) 100%
+  );
+}
+
+/* Background colors for open and closed states */
+.openHeader {
+  background: rgb(255, 255, 255);
+  background: linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.2863270308123249) 0%,
+    rgba(255, 255, 255, 0.28352591036414565) 100%
+  );
+}
+
+.closedHeader {
+  background: rgb(255, 255, 255);
+  background: linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.2863270308123249) 0%,
+    rgba(255, 255, 255, 0.28352591036414565) 100%
+  );
+}
+
+.open .content {
+  background: rgb(255, 255, 255);
+  background: linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.2863270308123249) 0%,
+    rgba(255, 255, 255, 0.28352591036414565) 100%
+  );
+}
+
+.closed .toggleButton {
+  background: rgb(255, 255, 255);
+  background: linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.2863270308123249) 20%,
+    rgba(255, 255, 255, 0.28352591036414565) 100%
+  );
+}
+
+.open .toggleButton {
+  background-color: #ffc107;
+}
+
+
+@media (max-width: 768px) {
+  .main {
+    margin: 20px 0;
+  }
+
+    .collapsibleList {
+      width: 95%;
+    }
+  
+    .heading {
+      font-size: 36px;
+    }
+  
+    .title {
+      flex-grow: 1;
+      font-size: 14px;
+      margin-left: 5px;
+      font-family: "poppins";
+    }
+
+    .number {
+        font-size: 12px;
+      }
+
+      .content {
+        font-size: 1.6vh;
+        font-weight: 100;
+      }
+  }
+
+
+
+  @media (max-width: 395px) {
+    .main {
+      margin: 10px 0;
+    }
+  
+      .collapsibleList {
+        width: 100%;
+      }
+    
+      .heading {
+        font-size: 24px;
+      }
+    
+      .title {
+        flex-grow: 1;
+        font-size: 12px;
+        margin-left: 5px;
+        font-family: "poppins";
+      }
+    }

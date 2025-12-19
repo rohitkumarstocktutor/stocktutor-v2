@@ -1,0 +1,63 @@
+.vimeo_iframe_container {
+  height: 78vh; /* Initial height for larger screens */
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden; /* Ensures video doesn't overflow the container */
+}
+
+.vimeo_iframe {
+  border-radius: 20px;
+  height: 100%; /* Make iframe fill the container */
+  width: 100%;
+  object-fit: cover; /* Ensures the video covers the entire container */
+}
+
+@media (max-width: 1285px) {
+  .vimeo_iframe_container {
+    height: 58vh; 
+  }
+}
+
+/* Adjust for mid-size screens */
+@media (max-width: 1285px) {
+  .vimeo_iframe_container {
+    height: 58vh; 
+  }
+}
+
+@media (max-width: 1245px) {
+  .vimeo_iframe_container {
+    height: 56vh;
+  }
+}
+
+/* Adjust for tablets and small desktops */
+@media (max-width: 991.98px) {
+  .vimeo_iframe_container {
+    margin: auto;
+    height: 50vh;
+    width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  .vimeo_iframe_container {
+    margin-top: 40px;
+    height: 40vh; /* Adjust height for tablets and smaller screens */
+  }
+}
+
+/* Adjust for mobile devices */
+@media (max-width: 575.98px) {
+  .vimeo_iframe_container {
+    margin-top: 40px;
+    height: 30vh; /* Further adjust height for mobile */
+  }
+}
+
+.vimeo_iframe {
+  border-radius: 20px;
+  height: 100%; /* Maintain full height within the container */
+  width: 100%;
+  object-fit: cover; /* Ensures the video fills the entire container proportionally */
+}

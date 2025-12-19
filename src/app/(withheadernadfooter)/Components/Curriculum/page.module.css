@@ -1,0 +1,246 @@
+.main {
+    padding: 120px 40px;
+    background-color: #01233C;
+}
+
+.heading {
+    font-size: 20vh;
+    font-family: 'alfa slab one';
+    letter-spacing: 10px;
+    color: white;
+    opacity: 25%;
+    -webkit-text-stroke-width: 3px;
+    -webkit-text-stroke-color: rgb(98, 98, 98);
+    text-align: center;
+}
+
+.textbox1,
+.textbox2,
+.textbox3,
+.textbox4 {
+    width: 220px;
+    border-radius: 12px;
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+}
+
+.upperbox {
+    display: flex;
+    gap: 300px;
+    padding-left: 40px;
+}
+
+.upperbox1 {
+    display: flex;
+    align-items: flex-end;
+    gap: 16px;
+}
+
+.textbox1 {
+    border: 1px solid #4DE2D9;
+    background: rgb(207, 207, 207);
+    background: radial-gradient(circle, rgba(125, 125, 125, 0.25) 100%, rgba(125, 125, 125, 0.219) 100%);
+}
+
+.textbox1 h3 {
+    background: -webkit-linear-gradient(left, #4DE2D9, #535050);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "alfa slab one";
+    padding-bottom: 8px;
+}
+
+.textbox1 li {
+    color: white;
+    font-size: 14px;
+    list-style: disc;
+    margin-left: 16px;
+    width: fit-content;
+    padding-bottom: 4px;
+}
+
+.upperbox2 {
+    display: flex;
+    align-items: flex-end;
+    gap: 16px;
+}
+
+.textbox2 {
+    border: 1px solid #E87272;
+    background: rgb(207, 207, 207);
+    background: radial-gradient(circle, rgba(125, 125, 125, 0.25) 100%, rgba(125, 125, 125, 0.219) 100%);
+}
+
+.textbox2 h3 {
+    background: -webkit-linear-gradient(left, #E87272, #535050);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "alfa slab one";
+    padding-bottom: 8px;
+}
+
+.textbox2 li {
+    color: white;
+    font-size: 14px;
+    list-style: disc;
+    margin-left: 16px;
+    width: fit-content;
+    padding-bottom: 4px;
+}
+
+.lowerbox {
+    display: flex;
+    gap: 300px;
+    justify-content: end;
+    padding-right: 80px;
+}
+
+.lowerbox1 {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.textbox3 {
+    border: 1px solid #DF6EF2;
+    background: rgb(207, 207, 207);
+    background: radial-gradient(circle, rgba(125, 125, 125, 0.25) 100%, rgba(125, 125, 125, 0.219) 100%);
+}
+
+.textbox3 h3 {
+    background: -webkit-linear-gradient(left, #DF6EF2, #2d2d2d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "alfa slab one";
+    padding-bottom: 8px;
+}
+
+.textbox3 li {
+    color: white;
+    font-size: 14px;
+    list-style: disc;
+    margin-left: 16px;
+    width: fit-content;
+    padding-bottom: 4px;
+}
+
+.lowerbox2 {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.textbox4 {
+    border: 1px solid #33C878;
+    background: rgb(207, 207, 207);
+    background: radial-gradient(circle, rgba(125, 125, 125, 0.25) 100%, rgba(125, 125, 125, 0.219) 100%);
+}
+
+.textbox4 h3 {
+    background: -webkit-linear-gradient(left, #33C878, #535050);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "alfa slab one";
+    padding-bottom: 8px;
+}
+
+.textbox4 li {
+    color: white;
+    font-size: 14px;
+    list-style: disc;
+    margin-left: 16px;
+    width: fit-content;
+    padding-bottom: 4px;
+}
+.popupOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .popupContent {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 80%;
+    max-width: 800px;
+    max-height: 700px;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  }
+  
+  .closeButton {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    background-color: transparent;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #555; 
+    transition: color 0.2s ease-in-out;
+  }
+  
+  .closeButton:hover {
+    color: #000; /* Darken color on hover for interactivity */
+  }
+  
+  .closeButton::before {
+    content: '\00d7'; /* Unicode for the "×" symbol */
+    font-size: 2rem;  /* Larger size for the close icon */
+  }
+  
+  .clickText {
+    color: #FFCB42;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    cursor: pointer;
+    text-decoration: underline; /* Add underline for clickable visual cue */
+  }
+  
+  .clickText:hover {
+    text-decoration: none;
+  }
+  
+/* Responsive adjustments for 13-inch and 14-inch laptop screens */
+@media (max-width: 1440px) {
+    .heading {
+      font-size: 19vh;
+    }
+  }
+  
+  @media (max-width: 1366px) {
+    .heading {
+      font-size: 18vh;
+    }
+  }
+  
+  /* Further adjustments for smaller screens */
+  @media (max-width: 1280px) {
+    .heading {
+      font-size: 16vh;
+    }
+  }
+  
+  @media (max-width: 1024px) {
+    .heading {
+      font-size: 14vh;
+    }
+  }

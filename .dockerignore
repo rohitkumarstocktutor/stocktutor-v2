@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+coverage
+*.test.*
+*.spec.*
+jest.config.js
+jest.setup.js
+.vscode
+.idea
+*.sublime-*
+Dockerfile
+.dockerignore
+README.md
+.git
+.gitignore

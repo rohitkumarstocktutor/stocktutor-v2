@@ -1,0 +1,19 @@
+@keyframes moveLetter {
+    0% {
+      transform: translateY(100%);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  
+  .animate-letter {
+    display: inline-block;
+    opacity: 0;
+    animation: moveLetter 0.5s forwards;
+  }
+
+  
+  

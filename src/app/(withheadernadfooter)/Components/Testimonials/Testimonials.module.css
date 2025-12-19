@@ -1,0 +1,61 @@
+/* Animations for sliding in from left and right */
+@keyframes slideInLeft {
+    0% {
+      transform: translateX(-100%);
+      opacity: 0;
+    }
+    50% {
+      transform: translateX(10%);
+      opacity: 0.5;
+    }
+    100% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes slideInRight {
+    0% {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+    50% {
+      transform: translateX(-10%);
+      opacity: 0.5;
+    }
+    100% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  
+  /* Animations applied only for mobile screens */
+  @media (max-width: 640px) {
+    .slide-left {
+      animation: slideInLeft 2s ease-out;
+    }
+    
+    .slide-right {
+      animation: slideInRight 2s ease-out;
+    }
+  }
+  
+  /* Animations applied for small screens (tablets) */
+  @media (min-width: 641px) and (max-width: 1024px) {
+    .slide-left {
+      animation: slideInLeft 2s ease-out;
+    }
+    
+    .slide-right {
+      animation: slideInRight 2s ease-out;
+    }
+  }
+  
+  /* No animations applied for screens larger than 1024px */
+  @media (min-width: 1025px) {
+    .slide-left,
+    .slide-right {
+      animation: none; /* No animation on large screens */
+    }
+  }
+  

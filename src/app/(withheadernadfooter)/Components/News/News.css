@@ -1,0 +1,54 @@
+.news-section {
+  text-align: center;
+  background: #01233C;
+  margin-top: 40px;
+}
+
+.news-heading {
+  margin-top: 6vh;
+  text-align: left;
+  font-size: 8vh; 
+  font-weight: 400;
+  color: #c7c5c537;
+  padding-left: 5%;
+  font-family: 'Alfa Slab One', sans-serif;
+}
+
+/* For medium-sized screens */
+@media (min-width: 640px) {
+  .news-heading {
+    font-size: 10vh;
+  margin-top: 0px;
+
+  }
+}
+
+/* For large-sized screens */
+@media (min-width: 768px) {
+  .news-heading {
+    font-size: 12vh;
+  margin-top: 40px;
+  }
+}
+
+/* For extra-large-sized screens */
+@media (min-width: 1024px) {
+  .news-section {
+    margin: 80px 0px;
+  }
+
+  .news-heading {
+    font-size: 14vh;
+  }
+}
+
+/* For 2xl-sized screens */
+@media (min-width: 1280px) {
+  .news-section {
+    margin: 80px 0px;
+  }
+  
+  .news-heading {
+    font-size: 16vh;
+  }
+}

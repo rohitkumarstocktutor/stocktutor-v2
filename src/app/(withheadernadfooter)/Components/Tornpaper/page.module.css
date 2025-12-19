@@ -1,0 +1,223 @@
+.mainbox {
+    padding: 200px 40px ;
+    color: #00264d;
+    background-image: url("https://st-staticimg.s3.ap-south-1.amazonaws.com/assets/bigtorn.png");
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: center;
+}
+
+@media (min-width: 1200px) and (max-width: 1536px) {
+    .mainbox{
+        padding: 200px 40px;
+    }
+}
+
+.missionSection {
+    background: transparent;
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    justify-content: space-around;
+}
+
+.textContainer {
+    background: transparent;
+    flex: 1;
+    padding: 20px;
+    max-width: 600px;
+}
+
+.title {
+    font-family: 'alfa slab one';
+    background: transparent;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.description {
+    background: transparent;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.stats {
+    background: transparent;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 1.2rem;
+}
+
+.statItem {
+    background: transparent;
+    margin-right: 30px;
+}
+
+.videoWrapper {
+    background: transparent;
+    max-width: 400px;
+    max-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.benefitsSection {
+    background: transparent;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 40px;
+    justify-content: space-around;
+}
+
+.benefitsTitle {
+    font-family: 'alfa slab one';
+    background: transparent;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.benefitsDescription {
+    background: transparent;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    max-width: 500px;
+}
+
+.benefitsList {
+    background: transparent;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.imagesContainer {
+    background: transparent;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.image {
+    background: transparent;
+    max-width: 500px;
+}
+
+@media (max-width: 700px) {
+    .stats {
+        padding-bottom: 20px;
+        font-size: 14px;
+        font-weight: 500;
+    }
+    .mainbox{
+        background-color: white;
+        background-image: none;
+        padding: 100px 0px 0px 0px;
+        margin: 0%;
+    }
+    .missionSection {
+        flex-direction: column-reverse;
+        gap: 40px;
+        align-items: center;
+        justify-content: center ;
+    }
+    .videoWrapper {
+        background: transparent;
+        width: 200px;
+        height: 200px;
+        padding: 0%;
+        margin: 0%;
+        align-items: center;
+        justify-content: center;
+ 
+    }
+    .benefitsSection{
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        justify-content: center ;     
+        padding: 20px;
+    }
+
+    .benefitsList {
+        flex-direction: row;
+        gap: 10px;
+        font-size: 14px;
+        font-weight: 500;
+        justify-content: space-between;
+    }
+
+    .image {
+        max-width: 90%;
+    }
+}
+
+
+@media (max-width: 400px) {
+    .stats {
+        padding-bottom: 20px;
+        font-size: 14px;
+        font-weight: 500;
+    }
+    .mainbox{
+        background-color: white;
+        background-image: none;
+        padding: 100px 0px 0px 0px;
+        margin: 0%;
+    }
+    .missionSection {
+        flex-direction: column-reverse;
+        gap: 40px;
+        align-items: center;
+        justify-content: center ;
+    }
+    .title {
+        font-size: 24px;
+    }
+    .benefitsTitle {
+        font-size: 24px;
+    }
+    .description {
+        font-size: 1rem;
+    }
+    .benefitsDescription {
+        font-size: 1rem;
+    }
+    .videoWrapper {
+        background: transparent;
+        width: 200px;
+        height: 200px;
+        padding: 0%;
+        margin: 0%;
+        align-items: center;
+        justify-content: center;
+ 
+    }
+    .benefitsSection{
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        justify-content: center ;     
+        padding: 20px;
+    }
+
+    .benefitsList {
+        flex-direction: row;
+        gap: 10px;
+        font-size: 14px;
+        font-weight: 500;
+        justify-content: space-between;
+    }
+
+    .image {
+        max-width: 90%;
+    }
+}

@@ -1,0 +1,118 @@
+.main {
+    padding: 60px 20px;
+    background-color: #01233C;
+  }
+  
+  .heading {
+    font-size: 40px;
+    font-family: 'Alfa Slab One';
+    letter-spacing: 2px;
+    color: white;
+    opacity: 25%;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: rgb(98, 98, 98);
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .section {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 40px;
+    position: relative;
+  }
+  
+  .section.alternate {
+    flex-direction: row;
+  }
+  
+  .number {
+    font-size: 100px;
+    font-family: 'Alfa Slab One';
+    color: white;
+    opacity: 0.1;
+    flex: 0 0 50px;
+  }
+  
+  .textbox1,
+  .textbox2,
+  .textbox3,
+  .textbox4 {
+    width: 220px;
+    border-radius: 12px;
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+    background: radial-gradient(circle, rgba(125, 125, 125, 0.25) 100%, rgba(125, 125, 125, 0.219) 100%);
+    border: 1px solid;
+  }
+  
+  .textbox1 {
+    border-color: #4DE2D9;
+  }
+  
+  .textbox1 h3 {
+    background: -webkit-linear-gradient(left, #4DE2D9, #535050);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: "Alfa Slab One";
+    padding-bottom: 8px;
+  }
+  
+  .textbox2 {
+    border-color: #E87272;
+  }
+  
+  .textbox2 h3 {
+    background: -webkit-linear-gradient(left, #E87272, #535050);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: "Alfa Slab One";
+    padding-bottom: 8px;
+  }
+  
+  .textbox3 {
+    border-color: #DF6EF2;
+  }
+  
+  .textbox3 h3 {
+    background: -webkit-linear-gradient(left, #DF6EF2, #2d2d2d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: "Alfa Slab One";
+    padding-bottom: 8px;
+  }
+  
+  .textbox4 {
+    border-color: #33C878;
+  }
+  
+  .textbox4 h3 {
+    background: -webkit-linear-gradient(left, #33C878, #535050);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: "Alfa Slab One";
+    padding-bottom: 8px;
+  }
+  
+  .textbox1 li,
+  .textbox2 li,
+  .textbox3 li,
+  .textbox4 li {
+    color: white;
+    font-size: 14px;
+    list-style: disc;
+    margin-left: 16px;
+    width: fit-content;
+    padding-bottom: 4px;
+  }
+  

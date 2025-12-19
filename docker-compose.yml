@@ -1,0 +1,15 @@
+version: '3.5'
+
+services:
+
+  frontend:
+    container_name: frontend_new
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    image: frontend_new
+    ports:
+      - 3000:3000
+    env_file:
+      - .env
+    restart: unless-stopped
